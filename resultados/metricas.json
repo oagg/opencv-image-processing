@@ -1,0 +1,41 @@
+{
+  "semilla": 42,
+  "versiones": {
+    "opencv": "4.10.0",
+    "numpy": "2.2.6"
+  },
+  "sal_pimienta": {
+    "Ruidosa (sin filtrar)": {
+      "mse": 1761.0443448398894,
+      "psnr_db": 15.673100687979725
+    },
+    "Mediana 5x5": {
+      "mse": 111.13325862991705,
+      "psnr_db": 27.672363120268315
+    },
+    "Gaussiano 5x5": {
+      "mse": 215.14250512889126,
+      "psnr_db": 24.803541396050925
+    },
+    "Bilateral": {
+      "mse": 1720.331308536259,
+      "psnr_db": 15.774682676736258
+    }
+  },
+  "movimiento_sintetico": {
+    "mse_borrosa": 416.42496840633487,
+    "mse_realzada": 397.7840965108046
+  },
+  "radial_barrel": {
+    "mse_antes": 298.5719404208313,
+    "mse_despues": 24.921970709284302,
+    "psnr_antes_db": 23.380313702484983,
+    "psnr_despues_db": 34.16497979609199
+  },
+  "otsu": {
+    "manual": 132,
+    "opencv": 132
+  },
+  "objetos_rojos": 2,
+  "figuras_generadas": 32
+}
