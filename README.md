@@ -106,11 +106,7 @@ Hay seis pruebas con entradas sintéticas: comprueban la distorsión nula, la co
 
 ## Lo que falta por probar
 
-Las seis fotos sirven para explorar las técnicas, pero son pocas para evaluar si los parámetros funcionan en otras escenas. La segmentación todavía no se compara con máscaras anotadas.
-
-Las aberraciones son simulaciones sencillas y la representación oponente es una transformación lineal, no el espacio oRGB completo. Tampoco se implementa deconvolución de Wiener. En las fotos reales sin referencia, la nitidez aparente y la varianza del Laplaciano deben interpretarse con cuidado: también cambian con la textura y el ruido.
-
-Una continuación sería ampliar el dataset, medir la segmentación con máscaras de referencia y calibrar una cámara propia reservando imágenes para validar el resultado.
+Las seis fotos sirven para explorar las técnicas, pero son pocas para evaluar si los parámetros funcionan en otras escenas. La segmentación todavía no se compara con máscaras anotadas. Las aberraciones son simulaciones sencillas y la representación oponente es una transformación lineal, no el espacio oRGB completo. Tampoco se implementa deconvolución de Wiener. En las fotos reales sin referencia, la nitidez aparente y la varianza del Laplaciano deben interpretarse con cuidado: también cambian con la textura y el ruido. Una continuación sería ampliar el dataset, medir la segmentación con máscaras de referencia y calibrar una cámara propia reservando imágenes para validar el resultado.
 
 ## Datos y referencias
 
